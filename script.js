@@ -1,8 +1,8 @@
 'use strict';
 
 /* ══ Config — this repo, no need to touch unless it moves ══ */
-const GITHUB_OWNER = 'Science-by-Sketch';
-const GITHUB_REPO = 'assets';
+const GITHUB_OWNER = 'dimethylacetamide';
+const GITHUB_REPO = 'assetsFork';
 const GITHUB_BRANCH = 'main';
 
 const IMG_EXTS = new Set(['png', 'jpg', 'jpeg', 'gif', 'svg', 'webp', 'ico', 'avif']);
